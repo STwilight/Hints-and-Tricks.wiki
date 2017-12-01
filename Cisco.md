@@ -56,3 +56,9 @@ The `include` command performs template comparison on the output of the `show in
 **Source:** [slaptijack.com](https://slaptijack.com/networking/show-cisco-interface-status-and-traffic-rates-only/)
 
 ***
+
+### Unsuccessful login attempts
+
+All failed login attempts (including login name, IP address, port, attempts count and time of each event) can be shown using command: `show login failures`.
+
+***
