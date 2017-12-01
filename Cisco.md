@@ -43,3 +43,16 @@ Viewing current device status and Quiet Mode configuration: `show login`
 **Source:** [ccie-or-null.net](https://ccie-or-null.net/tag/cisco-quiet-mode/)
 
 ***
+
+## Viewing statistics
+
+### Interfaces statuses and traffic rates
+
+All interfaces statuses and traffic rates on them can be fetched in simple way using command:  
+`show interfaces | include line_protocol | input_rate | output_rate`  
+
+The `include` command performs template comparison on the output of the `show interfaces` command.  
+
+**Source:** [slaptijack.com](https://slaptijack.com/networking/show-cisco-interface-status-and-traffic-rates-only/)
+
+***
