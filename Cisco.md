@@ -96,6 +96,6 @@ And assign it to **WAN** interface:
 
 Now device's SNMP server can be accessed by the allowed host using password in read-only mode.
 
-**Source:** [nesvisti.ru](http://nesvisti.ru/?p=5537)
+**Source:** [techrepublic.com](https://www.techrepublic.com/blog/data-center/configure-snmp-on-a-cisco-router-or-switch/)
 
 ***
