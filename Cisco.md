@@ -95,3 +95,7 @@ And assign it to **WAN** interface:
 `ip access-group <Rule name> in`  
 
 Now device's SNMP server can be accessed by the allowed host using password in read-only mode.
+
+**Source:** [nesvisti.ru](http://nesvisti.ru/?p=5537)
+
+***
