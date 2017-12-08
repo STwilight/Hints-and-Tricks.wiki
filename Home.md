@@ -1,5 +1,5 @@
 ### List of pages by field of application:
 * Aruba
-* Cisco
+* [Cisco](https://github.com/STwilight/Hints-and-Tricks/wiki/Cisco)
 * Fortinet
-* Linux
+* [Linux](https://github.com/STwilight/Hints-and-Tricks/wiki/Linux)
