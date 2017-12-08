@@ -4,7 +4,7 @@
 
 ### New screen with human-readable name
 
-For creating a new screen with human-readable name use: `screen -S <Screen name>` command.
+For creating a new screen with human-readable name use: `screen -S '<Screen name>' <Command>` command.
 
 **Source:** [stackoverflow.com](https://stackoverflow.com/a/3202236)
 
