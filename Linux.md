@@ -49,7 +49,8 @@ Where:
 
 ### Merge several files into one
 
-Next command can be used to merge several files into single one: `cat <Path to source files> > <Path to result file>`.  
+Next command can be used to merge several files into single one:  
+`cat <Path to source files> > <Path to result file>`  
 Where:
 * `<Path to source files>` – can contain file type mask (like `*.txt`);
 * `<Path to result file>` – output file name or path to it.
