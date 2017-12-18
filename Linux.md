@@ -60,6 +60,9 @@ Where:
 
 ### View total directory size or single file size
 
-For viewing total directory size or single file size in human-readable format, just use `du -sh <Path to directory or file>` command.
+For viewing total directory size or single file size in human-readable format, just use command:  
+`du -sh <Path to directory or file>`
+
+**Source:** [stackexchange.com](https://unix.stackexchange.com/a/185765)
 
 ***
