@@ -1,5 +1,19 @@
 # Linux systems useful commands list
 
+## mkdir command
+
+### Create all folders in specified path with selected access mode
+
+Next command will create all folders in specified path even ever they are not exist: `mkdir -p <Path to directory>`.  
+Access mode can be assigned to the newly created directories using `-m` key: `mkdir -p <Permission bits> <Path to directory>`.  
+Where:
+* `<Path to directory>` – full path to the newly created directory (like, I know... `/tmp/super-secret-folder`);
+* `<Permission bits>` – linux permission bits in numeric format (like `0755` or `644`).
+
+**Source:** [linux.die.net](https://linux.die.net/man/1/mkdir)
+
+***
+
 ## screen utility
 
 ### New screen with human-readable name
