@@ -32,7 +32,7 @@ Running ffserver command: `ffserver -f <Config file>`.
 Where:  
 * `<Config file>` – ffserver configuration file (`/etc/ffserver.conf` by default).
 
-Launching ffmpeg stream: `ffmpeg -f <Format selecting> -i <Input source> <Output destination>`.
+Launching ffmpeg stream: `ffmpeg -f <Format selecting> -i <Input source> <Output destination>`.  
 Where:  
 * `<Format selecting>` – format type (`v4l2` is suitable);
 * `<Input source>` – selecting input source (`/dev/video0` by default for video streaming from single web-cam);
@@ -44,3 +44,14 @@ Where:
 **Source:** [acmesystems.it](https://www.acmesystems.it/ffmpeg)
 
 ***
+
+## others
+
+### Merge several files into one
+
+Next command can be used to merge several files into single one: `cat <Path to source files> > <Path to result file>`.  
+Where:
+* `<Path to source files>` – can contain file type mask (like `*.txt`);
+* `<Path to result file>` – output file name or path to it.
+
+**Source:** [stackexchange.com](https://unix.stackexchange.com/a/3771)
