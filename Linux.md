@@ -32,16 +32,20 @@ Running ffserver command: `ffserver -f <Config file>`.
 Where:  
 * `<Config file>` – ffserver configuration file (`/etc/ffserver.conf` by default).
 
-Launching ffmpeg stream: `ffmpeg -f <Format selecting> -i <Input source> <Output destination>`.  
+Launching ffmpeg stream:  
+`ffmpeg -f <Format selecting> -s <Resolution selecting> -framerate <FPS> -pixel_format <Pixel format> -i <Input source> <Output destination>`.  
 Where:  
-* `<Format selecting>` – format type (`v4l2` is suitable);
+* `<Format selecting>` – format type (`video4linux2` is suitable);
+* `<Resolution selecting>` – source resolution selecting (like `640x480` or another supported one);
+* `<FPS>` – source frames per second value that's needed (simple number like `30`);
+* `<Pixel format>` – pixel format, that will be used (`yuyv422` is good choice);
 * `<Input source>` – selecting input source (`/dev/video0` by default for video streaming from single web-cam);
 * `<Output destination>` – selecting output destination (`http://<Host name>:<Port>/<Feed name>` for streaming, where:
   * `<Host name>` – host name or IP address of the streaming host (`localhost` is good choice!);
   * `<Port>` – selected port for the streaming server (from the `/etc/ffserver.conf` file, `8090` by default);
   * `<Feed name>` – name of the configured feed (from the `/etc/ffserver.conf` file, `feed1.ffm` by default).
 
-**Source:** [acmesystems.it](https://www.acmesystems.it/ffmpeg)
+**Sources:** [acmesystems.it](https://www.acmesystems.it/ffmpeg), [github.com](https://gist.github.com/peterhellberg/ebfc72147c2009ee720aafe57ce9c141)
 
 ***
 
