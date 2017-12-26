@@ -1,4 +1,16 @@
 # Linux systems useful commands list
+* [Commands and Utilities](#commands-and-utilities)
+  * [mkdir](#mkdir-command)
+  * [screen](#screen-utility)
+  * [ffmpeg](#ffmpeg-utility)
+* [System Information](#system-information)
+  * [Showing all available partitions](#showing-all-available-partitions)
+  * [Checking HDD health state (smartmontools)](#checking-hdd-health-state-smartmontools)
+* [Others](#others)
+  * [Merge several files into one](#merge-several-files-into-one)
+  * [View total directory size or single file size](#view-total-directory-size-or-single-file-size)
+
+## Commands and Utilities
 
 ## `mkdir` command
 
