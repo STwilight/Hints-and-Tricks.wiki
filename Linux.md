@@ -1,6 +1,6 @@
 # Linux systems useful commands list
 
-## mkdir command
+## `mkdir` command
 
 ### Create all folders in specified path with selected access mode
 
@@ -14,7 +14,7 @@ Where:
 
 ***
 
-## screen utility
+## `screen` utility
 
 ### New screen with human-readable name
 
@@ -24,7 +24,7 @@ For creating a new screen with human-readable name use: `screen -S '<Screen name
 
 ***
 
-## ffmpeg utility
+## `ffmpeg` utility
 
 ### Video streaming using ffmpeg
 
@@ -49,7 +49,31 @@ Where:
 
 ***
 
-## others
+## System Information
+
+### Showing all available partitions
+
+To view all partitions just use: `sudo fdisk -l`.  
+Also, `lsblk` command can be used.
+
+**Source:** [linux.die.net](https://linux.die.net/man/8/fdisk)
+
+***
+
+### Checking HDD health state (smartmontools)
+
+To show S.M.A.R.T. capabilities of the device: `sudo smartctl -c <Disk name>`.  
+To show S.M.A.R.T. status of the device: `sudo smartctl -H <Disk name>`.  
+To show all S.M.A.R.T. information of the device: `sudo smartctl -a <Disk name>`.  
+
+Where:  
+* `<Disk name>` – disk name (like `/dev/sda`).
+
+**Source:** [linux.die.net](https://linux.die.net/man/8/smartctl)
+
+***
+
+## Others
 
 ### Merge several files into one
 
