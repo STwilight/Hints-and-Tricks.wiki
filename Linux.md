@@ -10,6 +10,8 @@
   * [Merge several files into one](#merge-several-files-into-one)
   * [View total directory size or single file size](#view-total-directory-size-or-single-file-size)
 
+***
+
 ## Commands and Utilities
 
 ## `mkdir` command
