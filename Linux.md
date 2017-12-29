@@ -4,6 +4,7 @@
   * [screen](#screen-utility)
   * [ffmpeg](#ffmpeg-utility)
 * [System Information](#system-information)
+  * [Getting CPU information](#getting-cpu-information)
   * [Showing all available partitions](#showing-all-available-partitions)
   * [Checking HDD health state (smartmontools)](#checking-hdd-health-state-smartmontools)
 * [Others](#others)
@@ -64,6 +65,14 @@ Where:
 ***
 
 ## System Information
+
+### Getting CPU information
+
+This command will show-off all technical information about installed CPU: `lscpu`.
+
+**Source:** [linux.die.net](https://linux.die.net/man/1/lscpu)
+
+***
 
 ### Showing all available partitions
 
