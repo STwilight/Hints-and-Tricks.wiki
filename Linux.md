@@ -10,6 +10,7 @@
 * [Others](#others)
   * [Merge several files into one](#merge-several-files-into-one)
   * [View total directory size or single file size](#view-total-directory-size-or-single-file-size)
+  * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
 
 ***
 
@@ -116,5 +117,13 @@ For viewing total directory size or single file size in human-readable format, j
 `du -sh <Path to directory or file>`
 
 **Source:** [stackexchange.com](https://unix.stackexchange.com/a/185765)
+
+***
+
+### Add an existing user to an existing secondary group
+
+To add an existing user to an existing secondary group must use this command: `usermod -a -G <Group name> <User name>`.
+
+**Source:** [linux.die.net](https://linux.die.net/man/8/usermod)
 
 ***
