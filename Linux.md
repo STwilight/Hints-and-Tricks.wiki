@@ -10,7 +10,9 @@
 * [Others](#others)
   * [Merge several files into one](#merge-several-files-into-one)
   * [View total directory size or single file size](#view-total-directory-size-or-single-file-size)
-  * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
+  * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)\
+  * [File content output without comments](#file-content-output-without-comments)
+  * [Find files matching specified name](#find-files-matching-specified-name)
 
 ***
 
@@ -126,5 +128,22 @@ To add an existing user to an existing secondary group must use this command:
 `usermod -a -G <Group name> <User name>`.
 
 **Source:** [linux.die.net](https://linux.die.net/man/8/usermod)
+
+***
+
+### File content output without comments
+
+Next command will execute file content output without comments:  
+`cat <Path to file> | egrep -v "^\s*(#|$)"`.
+
+**Source:** [kvz.io](http://kvz.io/blog/2007/07/11/cat-a-file-without-the-comments/)
+
+***
+
+### Find files matching specified name
+
+For searching for files with known name `find <Search folder> -name <Needed file name>` command can be used.
+
+**Source:** [stackoverflow.com](https://stackoverflow.com/a/16957078)
 
 ***
