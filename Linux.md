@@ -122,7 +122,8 @@ For viewing total directory size or single file size in human-readable format, j
 
 ### Add an existing user to an existing secondary group
 
-To add an existing user to an existing secondary group must use this command: `usermod -a -G <Group name> <User name>`.
+To add an existing user to an existing secondary group must use this command:  
+`usermod -a -G <Group name> <User name>`.
 
 **Source:** [linux.die.net](https://linux.die.net/man/8/usermod)
 
