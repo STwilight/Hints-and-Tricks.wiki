@@ -13,6 +13,7 @@
   * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)\
   * [File content output without comments](#file-content-output-without-comments)
   * [Find files matching specified name](#find-files-matching-specified-name)
+  * [Find files which containing specific string](#find-files-which-containing-specific-string)
 
 ***
 
@@ -142,7 +143,16 @@ Next command will execute file content output without comments:
 
 ### Find files matching specified name
 
-For searching for files with known name `find <Search folder> -name <Needed file name>` command can be used.
+For searching for files with known name `find <Search directory> -name <Needed file name>` command can be used.
+
+**Source:** [codecoffee.com](http://www.codecoffee.com/tipsforlinux/articles/21.html)
+
+***
+
+### Find files which containing specific string
+
+For searching for files which containing specific string, just use command:  
+`grep -rnw <Search directory> -e <Specific string>`.
 
 **Source:** [stackoverflow.com](https://stackoverflow.com/a/16957078)
 
