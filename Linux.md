@@ -1,5 +1,6 @@
 # Linux systems useful commands list
 * [Commands and Utilities](#commands-and-utilities)
+  * [dd](#dd-command)
   * [mkdir](#mkdir-command)
   * [screen](#screen-utility)
   * [ffmpeg](#ffmpeg-utility)
@@ -10,7 +11,7 @@
 * [Others](#others)
   * [Merge several files into one](#merge-several-files-into-one)
   * [View total directory size or single file size](#view-total-directory-size-or-single-file-size)
-  * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)\
+  * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
   * [File content output without comments](#file-content-output-without-comments)
   * [Find files matching specified name](#find-files-matching-specified-name)
   * [Find files which containing specific string](#find-files-which-containing-specific-string)
@@ -18,6 +19,26 @@
 ***
 
 ## Commands and Utilities
+
+## `dd` command
+
+### Hard drive data backup and restore
+
+To make an image of data, stored on hard drive, next command must be used:  
+`sudo dd if=<Source hard drive> conv=sync,noerror bs=64K status=progress | gzip -c  > <Path to image file>`.  
+Where:  
+* `<Source hard drive>` – path to the hard drive, that will be backuped (for examle, `/dev/sda`);
+* `<Path to image file>` – path to the result file, which will contain data (like `/media/user/usb/backup.img.gz`).
+
+To restore data to selected hard drive from a backup file, use this command:  
+`gunzip -c <Path to image file> | sudo dd of=<Target hard drive> status=progress`.  
+Where:  
+* `<Path to image file>` – path to the file, which contains an reserve copy of the data (like `/media/user/usb/backup.img.gz`);
+* `<Target hard drive>` – path to the hard drive, which will be overwritten with restored data (for examle, `/dev/sda`).
+
+**Source:** [linux.com](https://www.linux.com/learn/full-metal-backup-using-dd-command)
+
+***
 
 ## `mkdir` command
 
