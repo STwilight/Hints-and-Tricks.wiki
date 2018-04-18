@@ -10,6 +10,7 @@
   * [Checking HDD health state (smartmontools)](#checking-hdd-health-state-smartmontools)
 * [Others](#others)
   * [Merge several files into one](#merge-several-files-into-one)
+  * [Remove packet including its config files](#remove-packet-including-its-config-files)
   * [View total directory size or single file size](#view-total-directory-size-or-single-file-size)
   * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
   * [File content output without comments](#file-content-output-without-comments)
@@ -132,6 +133,15 @@ Where:
 * `<Path to result file>` – output file name or path to it.
 
 **Source:** [stackexchange.com](https://unix.stackexchange.com/a/3771)
+
+***
+
+### Remove packet including its config files
+
+To remove installed packet with configuration files, associated with it, next command will be helpful:  
+`sudo apt-get purge <Package name>`.
+
+**Source:** [askubuntu.com](https://askubuntu.com/a/147291)
 
 ***
 
