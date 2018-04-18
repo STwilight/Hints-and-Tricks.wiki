@@ -138,8 +138,7 @@ Where:
 
 ### Remove packet including its config files
 
-To remove installed packet with configuration files, associated with it, next command will be helpful:  
-`sudo apt-get purge <Package name>`.
+To remove installed packet with configuration files, associated with it, next command will be helpful: `sudo apt-get purge <Package name>`.
 
 **Source:** [askubuntu.com](https://askubuntu.com/a/147291)
 
