@@ -149,6 +149,12 @@ To remove installed packet with configuration files, associated with it, next co
 For viewing total directory size or single file size in human-readable format, just use command:  
 `du -sh <Path to directory or file>`
 
+For filtering items by size with limitation by directory level can be used next command:  
+`du -h --threshold=<Size> --max-depth=<Depth> <Path to directory or file>`  
+Where:
+* `<Size>` – limit size (`K`, `M`, `G` and others postfixes are accepted);
+* `<Depth>` – max level of scanning (simple number, e.g. `1`, `2`, `3`).
+
 **Source:** [stackexchange.com](https://unix.stackexchange.com/a/185765)
 
 ***
