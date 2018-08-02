@@ -3,6 +3,7 @@
   * [dd](#dd-command)
   * [mkdir](#mkdir-command)
   * [screen](#screen-utility)
+  * [su](#su-command)
   * [ffmpeg](#ffmpeg-utility)
 * [System Information](#system-information)
   * [Getting CPU information](#getting-cpu-information)
@@ -64,6 +65,16 @@ Where:
 For creating a new screen with human-readable name use: `screen -S '<Screen name>' <Command>` command.
 
 **Source:** [stackoverflow.com](https://stackoverflow.com/a/3202236)
+
+***
+
+## `su` command
+
+### Executing command from name of another user
+
+For executing command from name of another user use: `su <username> -c "<command>"` command.
+
+**Source:** [stackexchange.com](https://unix.stackexchange.com/a/361344)
 
 ***
 
