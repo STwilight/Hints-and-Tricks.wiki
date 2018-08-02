@@ -8,11 +8,13 @@
   * [Getting CPU information](#getting-cpu-information)
   * [Showing all available partitions](#showing-all-available-partitions)
   * [Checking HDD health state (smartmontools)](#checking-hdd-health-state-smartmontools)
+* [User Management](#user-management)
+  * [List all users in the system](#list-all-users-in-the-system)
+  * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
 * [Others](#others)
   * [Merge several files into one](#merge-several-files-into-one)
   * [Remove packet including its config files](#remove-packet-including-its-config-files)
   * [View total directory size or single file size](#view-total-directory-size-or-single-file-size)
-  * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
   * [File content output without comments](#file-content-output-without-comments)
   * [Find files matching specified name](#find-files-matching-specified-name)
   * [Find files which containing specific string](#find-files-which-containing-specific-string)
@@ -122,6 +124,26 @@ Where:
 
 ***
 
+## User Management
+
+### List all users in the system
+
+To list all of existing local users in the system this command will be useful:  
+`cut -d: -f1 /etc/passwd`.
+
+**Source:** [askubuntu.com](https://askubuntu.com/questions/410244/a-command-to-list-all-users-and-how-to-add-delete-modify-users)
+
+***
+
+### Add an existing user to an existing secondary group
+
+To add an existing user to an existing secondary group must use this command:  
+`usermod -a -G <Group name> <User name>`.
+
+**Source:** [linux.die.net](https://linux.die.net/man/8/usermod)
+
+***
+
 ## Others
 
 ### Merge several files into one
@@ -156,15 +178,6 @@ Where:
 * `<Depth>` – max level of scanning (simple number, e.g. `1`, `2`, `3`).
 
 **Source:** [stackexchange.com](https://unix.stackexchange.com/a/185765)
-
-***
-
-### Add an existing user to an existing secondary group
-
-To add an existing user to an existing secondary group must use this command:  
-`usermod -a -G <Group name> <User name>`.
-
-**Source:** [linux.die.net](https://linux.die.net/man/8/usermod)
 
 ***
 
