@@ -172,11 +172,13 @@ To add an existing user to an existing secondary group must use this command:
 ## Services and their configs
 
 
-| Service | Packet name        | Config files           | Service file |
-| ------- | --------- | ---------------------- | --------------------- |
-| SAMBA   | samba     | /etc/samba/smb.conf    | /etc/init.d/samba     |
-| TFTP    | tftpd-hpa | /etc/default/tftpd-hpa | /etc/init.d/tftpd-hpa |
-| |           | /etc/tftpd.remap       |                       |
+| Service | Packet name       | Config files           | Service file                  |
+| ------- | ----------------- | ---------------------- | ----------------------------- |
+| SAMBA   | samba             | /etc/samba/smb.conf    | /etc/init.d/samba             |
+| TFTP    | tftpd-hpa         | /etc/default/tftpd-hpa | /etc/init.d/tftpd-hpa         |
+|         |                   | /etc/tftpd.remap       |                               |
+| NFS     | nfs-kernel-server | /etc/exports           | /etc/init.d/nfs-kernel-server |
+|         | nfs-common        |                        |                               |
 
 ***
 
