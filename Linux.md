@@ -13,6 +13,7 @@
 * [User Management](#user-management)
   * [List all users in the system](#list-all-users-in-the-system)
   * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
+* [Services and their configs](#services-and-their-configs)
 * [Others](#others)
   * [Merge several files into one](#merge-several-files-into-one)
   * [Remove packet including its config files](#remove-packet-including-its-config-files)
@@ -165,6 +166,17 @@ To add an existing user to an existing secondary group must use this command:
 `usermod -a -G <Group name> <User name>`.
 
 **Source:** [linux.die.net](https://linux.die.net/man/8/usermod)
+
+***
+
+## Services and their configs
+
+
+| Service | Packet name        | Config files           | Service file |
+| ------- | --------- | ---------------------- | --------------------- |
+| SAMBA   | samba     | /etc/samba/smb.conf    | /etc/init.d/samba     |
+| TFTP    | tftpd-hpa | /etc/default/tftpd-hpa | /etc/init.d/tftpd-hpa |
+| |           | /etc/tftpd.remap       |                       |
 
 ***
 
