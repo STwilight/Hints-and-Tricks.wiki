@@ -1,5 +1,6 @@
 # Linux systems useful commands list
 * [Commands and Utilities](#commands-and-utilities)
+  * [apt](#apt-utility)
   * [dd](#dd-command)
   * [mkdir](#mkdir-command)
   * [screen](#screen-utility)
@@ -26,6 +27,16 @@
 ***
 
 ## Commands and Utilities
+
+## `apt` utility
+
+### Listing all installed packages in the system
+
+Next command will print out a list of installed packages: `sudo apt list --installed`.
+
+**Source:** [askubuntu.com](https://askubuntu.com/a/17829)
+
+***
 
 ## `dd` command
 
