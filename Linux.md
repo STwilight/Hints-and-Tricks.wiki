@@ -20,6 +20,7 @@
   * [File content output without comments](#file-content-output-without-comments)
   * [Find files matching specified name](#find-files-matching-specified-name)
   * [Find files which containing specific string](#find-files-which-containing-specific-string)
+  * [Change permissions only on files](#change-permissions-only-on-files)
 
 ***
 
@@ -73,7 +74,7 @@ For creating a new screen with human-readable name use: `screen -S '<Screen name
 
 ### Executing command from name of another user
 
-For executing command from name of another user use: `su <username> -c "<command>"` command.
+For executing command from name of another user use: `su <Username> -c "<Command>"` command.
 
 **Source:** [stackexchange.com](https://unix.stackexchange.com/a/361344)
 
@@ -109,7 +110,7 @@ Where:
 ### Copying files from local machine to remote SMB server
 
 For copying files recursivelly from local machine to remote SMB server use next command:  
-`smbclient //<Remote SMB Server Address> -U <Username> -c 'prompt OFF; recurse ON; cd <Remote Directory>; lcd <Local Directory>; mput *'`.
+`smbclient //<Remote SMB server address> -U <Username> -c 'prompt OFF; recurse ON; cd <Remote directory>; lcd <Local directory>; mput *'`.
 
 **Source:** [stackoverflow.com](https://stackoverflow.com/a/46096270)
 
@@ -227,5 +228,14 @@ For searching for files which containing specific string, just use command:
 `grep -rnw <Search directory> -e <Specific string>`.
 
 **Source:** [stackoverflow.com](https://stackoverflow.com/a/16957078)
+
+***
+
+### Change permissions only on files
+
+For changing permissions only on files in selected directory, next command can be used:  
+`find <Path to the directory> -type f | sudo xargs chmod <Permissions as octal value>`.
+
+**Source:** [askubuntu.com](https://askubuntu.com/a/58468)
 
 ***
