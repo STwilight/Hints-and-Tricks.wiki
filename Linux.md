@@ -5,6 +5,7 @@
   * [screen](#screen-utility)
   * [su](#su-command)
   * [ffmpeg](#ffmpeg-utility)
+  * [smbclient](#smbclient-utility)
 * [System Information](#system-information)
   * [Getting CPU information](#getting-cpu-information)
   * [Showing all available partitions](#showing-all-available-partitions)
@@ -100,6 +101,17 @@ Where:
   * `<Feed name>` – name of the configured feed (from the `/etc/ffserver.conf` file, `feed1.ffm` by default).
 
 **Sources:** [acmesystems.it](https://www.acmesystems.it/ffmpeg), [github.com](https://gist.github.com/peterhellberg/ebfc72147c2009ee720aafe57ce9c141)
+
+***
+
+## `smbclient` utility
+
+### Copying files from local machine to remote SMB server
+
+For copying files recursivelly from local machine to remote SMB server use next command:  
+`smbclient //<Remote SMB Server Address> -U <Username> -c 'prompt OFF; recurse ON; cd <Remote Directory>; lcd <Local Directory>; mput *'`.
+
+**Source:** [stackoverflow.com](https://stackoverflow.com/a/46096270)
 
 ***
 
