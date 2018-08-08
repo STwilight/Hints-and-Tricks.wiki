@@ -168,8 +168,7 @@ Where:
 ### Checking for running services
 
 To check all running services, that are listening on TCP and UDP ports, this command will be useful:  
-`netstat -lntu`.  
-Flags, that can be used:  
+`netstat -lntu`. Flags, that can be used:  
 * `-l` – show only services which are listening on some port;
 * `-n` – show port number (don't try to resolve the service name);
 * `-t` – include TCP ports;
