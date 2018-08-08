@@ -11,6 +11,8 @@
   * [Getting CPU information](#getting-cpu-information)
   * [Showing all available partitions](#showing-all-available-partitions)
   * [Checking HDD health state (smartmontools)](#checking-hdd-health-state-smartmontools)
+* [Networking](#networking)
+  * [Checking for running services](#checking-for-running-services)
 * [User Management](#user-management)
   * [List all users in the system](#list-all-users-in-the-system)
   * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
@@ -158,6 +160,23 @@ Where:
 * `<Disk name>` – disk name (like `/dev/sda`).
 
 **Source:** [linux.die.net](https://linux.die.net/man/8/smartctl)
+
+***
+
+## Networking
+
+### Checking for running services
+
+To check all running services, that are listening on TCP and UDP ports, this command will be useful:  
+`netstat -lntu`.  
+Flags, that can be used:  
+* `-l` – show only services which are listening on some port;
+* `-n` – show port number (don't try to resolve the service name);
+* `-t` – include TCP ports;
+* `-u` – include UDP ports;
+* `-p` – include name of the program.
+
+**Source:** [superuser.com](https://superuser.com/a/529844)
 
 ***
 
