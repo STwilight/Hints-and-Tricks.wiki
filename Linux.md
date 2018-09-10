@@ -26,6 +26,7 @@
   * [Find files which containing specific string](#find-files-which-containing-specific-string)
   * [Change permissions only on files](#change-permissions-only-on-files)
   * [Applying action on service when interface event has happened](#applying-action-on-service-when-interface-event-has-happened)
+  * [Measuring command time execution](#measuring-command-time-execution)
 
 ***
 
@@ -302,5 +303,14 @@ Script example listed below:
 > exit 0
 
 **Source:** [askubuntu.com](https://askubuntu.com/a/41445)
+
+***
+
+### Measuring command time execution
+
+To measure execution time of command or program command `time` can be used:  
+`time <command>`.
+
+**Source:** [stackoverflow.com](https://stackoverflow.com/a/385418)
 
 ***
