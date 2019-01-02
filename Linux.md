@@ -7,6 +7,7 @@
   * [su](#su-command)
   * [ffmpeg](#ffmpeg-utility)
   * [smbclient](#smbclient-utility)
+  * [watch](#watch-command)
 * [System Information](#system-information)
   * [Getting CPU information](#getting-cpu-information)
   * [Showing all available partitions](#showing-all-available-partitions)
@@ -129,6 +130,17 @@ For copying files recursivelly from local machine to remote SMB server use next 
 `smbclient //<Remote SMB server address> -U <Username> -c 'prompt OFF; recurse ON; cd <Remote directory>; lcd <Local directory>; mput *'`.
 
 **Source:** [stackoverflow.com](https://stackoverflow.com/a/46096270)
+
+***
+
+## `watch` command
+
+### Repeating command every X seconds
+
+For repeating specified command every X seconds you can use next construction:  
+`watch -n X <Command with arguments>`.
+
+**Source:** [tecmint.com](https://www.tecmint.com/run-repeat-linux-command-every-x-seconds/)
 
 ***
 
