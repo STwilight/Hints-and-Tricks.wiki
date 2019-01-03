@@ -18,6 +18,8 @@
   * [List all users in the system](#list-all-users-in-the-system)
   * [Add an existing user to an existing secondary group](#add-an-existing-user-to-an-existing-secondary-group)
 * [Services and their configs](#services-and-their-configs)
+* [VMware Virtualization](#vmware-virtualization)
+  * [VMware Tools installation](#vmware-tools-installation)
 * [Others](#others)
   * [Merge several files into one](#merge-several-files-into-one)
   * [Remove packet including its config files](#remove-packet-including-its-config-files)
@@ -222,6 +224,18 @@ To add an existing user to an existing secondary group must use this command:
 |         |                   | /etc/tftpd.remap       |                               |
 | NFS     | nfs-kernel-server | /etc/exports           | /etc/init.d/nfs-kernel-server |
 |         | nfs-common        |                        |                               |
+
+***
+
+## VMware Virtualization
+
+### VMware Tools installation
+
+VMware Tools can be installed in two ways:  
+* from CD disc, using vSphere or Workstation clients;
+* from repository, using command `sudo apt-get install open-vm-tools`.
+
+**Source:** [vmware.com](https://www.vmware.com/support/ws5/doc/ws_newguest_tools_linux.html#wp1118025), [kb.vmware.com](https://kb.vmware.com/s/article/2073803)
 
 ***
 
