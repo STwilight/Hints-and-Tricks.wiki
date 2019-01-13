@@ -1,0 +1,24 @@
+# Windows systems useful commands list
+
+## Activation and Licensing
+
+### Windows system activation using deployed KMS server
+
+For OS activation using on-premise deployed KMS server you need to execute several commands on client machine.  
+**Note:** all commands must be executed with elevated privileges.  
+
+Installing the KMS key for your Windows product ([see full list of keys there](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys)):  
+`slmgr /ipk XXXXX-XXXXX-XXXXX-XXXXX-XXXXX`.  
+
+Specifying the address of the KMS server manually (in case if you have no locally installed DNS server):  
+`slmgr /skms <KMS Server FQDN or IP address>:1688`.  
+
+Activating Windows on KMS server:  
+`slmgr /ato`.  
+
+Checking Windows activation status:  
+`slmgr /dli`.  
+
+**Sources:** [docs.microsoft.com](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys), [theitbros.com](https://theitbros.com/activate-windows-with-kms-server/)
+
+***
