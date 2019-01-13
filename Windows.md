@@ -7,7 +7,7 @@
 For OS activation using on-premise deployed KMS server you need to execute several commands on client machine.  
 **Note:** all commands must be executed with elevated privileges.  
 
-Installing the KMS key for your Windows product ([see full list of keys there](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys)):  
+Installing the KMS key for your Windows product ([see full list of keys there](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys#windows-server-semi-annual-channel-versions)):  
 `slmgr /ipk XXXXX-XXXXX-XXXXX-XXXXX-XXXXX`.  
 
 Specifying the address of the KMS server manually (in case if you have no locally installed DNS server):  
