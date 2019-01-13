@@ -19,6 +19,6 @@ Activating Windows on KMS server:
 Checking Windows activation status:  
 `slmgr /dli`.  
 
-**Sources:** [docs.microsoft.com](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys), [theitbros.com](https://theitbros.com/activate-windows-with-kms-server/)
+**Sources:** [docs.microsoft.com](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn502531(v=ws.11)), [docs.microsoft.com](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys), [theitbros.com](https://theitbros.com/activate-windows-with-kms-server/)
 
 ***
