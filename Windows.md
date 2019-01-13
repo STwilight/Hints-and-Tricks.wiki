@@ -6,8 +6,9 @@
 
 To enter new/change existing Windows product key use `slui 3` command.  
 To activate Windows using phone execute `slui 4` command.  
+To reset product key and force activation execute next (with elevated privelleges): `slmgr /rearm`.
 
-**Source:** [urtech.ca](https://www.urtech.ca/2016/02/solved-how-to-activate-windows-10-server-2016-through-command-line/)
+**Sources:** [urtech.ca](https://www.urtech.ca/2016/02/solved-how-to-activate-windows-10-server-2016-through-command-line/), [ss64.com](https://ss64.com/nt/slmgr.html)
 
 ***
 
@@ -28,6 +29,6 @@ Activating Windows on KMS server:
 Checking Windows activation status:  
 `slmgr /dli`.  
 
-**Sources:** [docs.microsoft.com](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn502531(v=ws.11)), [docs.microsoft.com](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys), [theitbros.com](https://theitbros.com/activate-windows-with-kms-server/), [ss64.com](https://ss64.com/nt/slmgr.html)
+**Sources:** [docs.microsoft.com](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn502531(v=ws.11)), [docs.microsoft.com](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys), [theitbros.com](https://theitbros.com/activate-windows-with-kms-server/)
 
 ***
