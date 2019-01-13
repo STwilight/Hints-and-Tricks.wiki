@@ -1,4 +1,4 @@
-# Pentesting notes
+# Security and pentesting notes
 
 ## Wireless networks
 
