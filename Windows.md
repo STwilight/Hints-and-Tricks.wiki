@@ -6,7 +6,10 @@
 
 To enter new/change existing Windows product key use `slui 3` command.  
 To activate Windows using phone execute `slui 4` command.  
-To reset product key and force activation execute next (with elevated privelleges): `slmgr /rearm`.
+To unnistal current installed product key and return license status back to trial state use: `slmgr /upk`.  
+To reset product key and force activation execute next: `slmgr /rearm`.  
+
+**Note:** all `slmgr` commands must be executed with elevated privileges. 
 
 **Sources:** [urtech.ca](https://www.urtech.ca/2016/02/solved-how-to-activate-windows-10-server-2016-through-command-line/), [ss64.com](https://ss64.com/nt/slmgr.html)
 
