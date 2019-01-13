@@ -3,6 +3,6 @@
 * [Cisco](https://github.com/STwilight/Hints-and-Tricks/wiki/Cisco)
 * Fortinet
 * [Linux](https://github.com/STwilight/Hints-and-Tricks/wiki/Linux)
-  * [Pentesting](https://github.com/STwilight/Hints-and-Tricks/wiki/Pentesting)
+  * [Security](https://github.com/STwilight/Hints-and-Tricks/wiki/Security)
   * [Apache](https://github.com/STwilight/Hints-and-Tricks/wiki/Apache)
 * [Windows](https://github.com/STwilight/Hints-and-Tricks/wiki/Windows)
