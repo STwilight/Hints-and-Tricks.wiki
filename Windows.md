@@ -6,6 +6,7 @@
 
 To enter new/change existing Windows product key use `slui 3` command.  
 To activate Windows using phone execute `slui 4` command.  
+
 To uninstall current product key and set trial state use: `slmgr /upk`.  
 To reset product key and start an evaluation period: `slmgr /rearm`.  
 
