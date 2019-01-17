@@ -37,3 +37,18 @@ Checking Windows activation status:
 **Sources:** [docs.microsoft.com](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn502531(v=ws.11)), [docs.microsoft.com](https://docs.microsoft.com/en-us/windows-server/get-started/kmsclientkeys), [theitbros.com](https://theitbros.com/activate-windows-with-kms-server/)
 
 ***
+
+## Maintenance
+
+### Windows Defender disabling
+
+To disbale Windows Defender you must change policy settings.  
+For this push `Win + R` key combination and run `gpedit.msc` (Local Group Policy Editor).  
+Then navigate next path:  
+> Computer Configuration > Administrative Templates > Windows Components > Windows Defender Antivirus
+
+Then find policy named `Turn off Windows Defender Antivirus` and set it's value to `True`, then reboot.
+
+**Source:** [windowscentral.com](https://www.windowscentral.com/how-permanently-disable-windows-defender-windows-10)
+
+***
