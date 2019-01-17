@@ -38,6 +38,12 @@ Checking Windows activation status:
 
 ***
 
+### Office package activation using deployed KMS server
+
+**Source:** [docs.microsoft.com](https://docs.microsoft.com/en-us/deployoffice/vlactivation/tools-to-manage-volume-activation-of-office)
+
+***
+
 ## Maintenance
 
 ### Windows Defender disabling
