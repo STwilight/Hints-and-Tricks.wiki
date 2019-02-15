@@ -20,4 +20,4 @@ Following list is constructed based on voice quality requirement with its decrea
 * GSM-FR (known as GSM)
 * G.723
 
-**Sources:** [wikipedia.org](https://en.wikipedia.org/wiki/Comparison_of_audio_coding_formats), [wiki.sipnet.ru](https://wiki.sipnet.ru/index.php?title=%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA%D0%B8), [wiki.sipnet.ru](https://wiki.sipnet.ru/index.php/%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA_OPUS) [grandstreamnetworks.ru](https://web.archive.org/web/20180706014454/grandstreamnetworks.ru/content/view/11/74)
+**Sources:** [wikipedia.org](https://en.wikipedia.org/wiki/Comparison_of_audio_coding_formats), [wiki.sipnet.ru](https://wiki.sipnet.ru/index.php?title=%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA%D0%B8), [wiki.sipnet.ru](https://wiki.sipnet.ru/index.php/%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA_OPUS), [grandstreamnetworks.ru](https://web.archive.org/web/20180706014454/grandstreamnetworks.ru/content/view/11/74)
