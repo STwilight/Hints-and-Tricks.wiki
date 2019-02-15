@@ -7,6 +7,7 @@
 **Note:** optimal codecs priority can be another for you and it depends be based on requirements to voice quality, link utilization, and support by hardware.  
 
 Following list is constructed based on voice quality requirement with its decreasing while moving to the bottom of the list (codecs on the top providing best voice quality, but consumpts more network traffic):  
+* G.722
 * G.711 (A-law), (known as PCMA)
 * G.711 (μ-law), (known as PCMU)
 * OPUS
@@ -14,9 +15,8 @@ Following list is constructed based on voice quality requirement with its decrea
 * G.721
 * iLBC
 * G.729
-* G.722
-  * G.722.1
-  * G.722.2 (known as AMR-WB)
+* G.722.1
+* G.722.2 (known as AMR-WB)
 * GSM-FR (known as GSM)
 * G.723
 
