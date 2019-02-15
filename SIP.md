@@ -9,9 +9,11 @@
 Following list is constructed based on voice quality requirement with its decreasing while moving to the bottom of the list (codecs on the top providing best voice quality, but consumpts more network traffic):  
 * G.711 (A-law), (known as PCMA)
 * G.711 (μ-law), (known as PCMU)
+* G.726
+* G.721
 * G.722
-* G.722.1
-* G.722.2 (known as AMR-WB)
+  * G.722.1
+  * G.722.2 (known as AMR-WB)
 * G.729
 * G.723
 
