@@ -30,6 +30,7 @@
   * [Change permissions only on files](#change-permissions-only-on-files)
   * [Applying action on service when interface event has happened](#applying-action-on-service-when-interface-event-has-happened)
   * [Measuring command time execution](#measuring-command-time-execution)
+  * [Add Full-HD resolution on VM linux](#add-full-hd-resolution-on-vm-linux)
 
 ***
 
@@ -338,5 +339,18 @@ To measure execution time of command or program command `time` can be used:
 `time <command>`.
 
 **Source:** [stackoverflow.com](https://stackoverflow.com/a/385418)
+
+***
+
+### Add Full-HD resolution on VM linux
+
+To add the Full-HD resolution on linux machine, that's running in virtual environment, use next commands from the list bellow.  
+Before using them please refer to the manual on source link and validate proper names of devices and modes for your installation.  
+`gtf 1920 1080 60`  
+`xrandr --newmode "1920x1080_60.00" 172.80 1920 2040 2248 2576 1080 1081 1084 1118 -HSync +Vsync`  
+`xrandr --addmode Virtual1 "1920x1080_60.00"`  
+`xrandr --output Virtual1 --mode "1920x1080_60.00"`  
+
+**Source:** [stackexchange.com](https://unix.stackexchange.com/a/227894)
 
 ***
